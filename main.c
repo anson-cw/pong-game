@@ -171,7 +171,6 @@ void gameEnd(Player *player, Player *ai_player){
         DrawText("YOU LOST", 450, 350, 75, WHITE);
     }
     DrawText("Press Enter to play again!", 300, 500, 50, WHITE);
-    
 }
 
 int main(){
