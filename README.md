@@ -1,15 +1,6 @@
 # Pong
 Classic pong game made using raylib. 
 
-## Download and Play
-
-[Download Snake for Windows](https://github.com/anson-cw/snake-game/releases/latest)  
-No raylib installation or compiler required. Simply download the executable and run it.
-
-## Controls
-Up and down arrow keys to move up and down.
-Return key to restart game when lost as well as after every point scored.
-
 ## Features
 Classic pong gameplay against an impossible to beat ai.
 
